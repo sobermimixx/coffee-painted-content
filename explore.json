@@ -1,0 +1,199 @@
+{
+ "schema": 1,
+ "version": "2026-12-04.1",
+ "_doc": "Explore 'By flavour' modules (D-022). Order = order on screen. Remove a module = delete it. families: catalogue families whose coffees it shows (union); ids: extra coffee ids. ground/a/b: theme swatch names or #RRGGBB. motif: built-in shape key; image: https PNG (transparent, square, >=312px) that replaces the motif. Hosted copy wins over the bundled one.",
+ "modules": [
+  {
+   "key": "citrus",
+   "en": "Citrus",
+   "zh": "柑橘",
+   "families": [
+    "citrus"
+   ],
+   "ground": "verdant",
+   "a": "sun",
+   "b": "guava",
+   "motif": "citrus"
+  },
+  {
+   "key": "caramel",
+   "en": "Caramel & sugar",
+   "zh": "焦糖糖类",
+   "families": [
+    "caramel"
+   ],
+   "ground": "sun",
+   "a": "verdant",
+   "b": "plum",
+   "motif": "caramel"
+  },
+  {
+   "key": "stone_fruit",
+   "en": "Stone fruit",
+   "zh": "核果",
+   "families": [
+    "stone_fruit"
+   ],
+   "ground": "sky",
+   "a": "verdant",
+   "b": "sun",
+   "motif": "stone_fruit"
+  },
+  {
+   "key": "berry",
+   "en": "Berry",
+   "zh": "莓果",
+   "families": [
+    "berry"
+   ],
+   "ground": "guava",
+   "a": "verdant",
+   "b": "sun",
+   "motif": "berry"
+  },
+  {
+   "key": "other_fruit",
+   "en": "Fresh fruit",
+   "zh": "鲜果",
+   "families": [
+    "other_fruit"
+   ],
+   "ground": "plum",
+   "a": "guava",
+   "b": "sun",
+   "motif": "other_fruit"
+  },
+  {
+   "key": "cocoa",
+   "en": "Cocoa & chocolate",
+   "zh": "可可巧克力",
+   "families": [
+    "cocoa"
+   ],
+   "ground": "leaf",
+   "a": "oat",
+   "b": "verdant",
+   "motif": "cocoa"
+  },
+  {
+   "key": "floral",
+   "en": "Floral",
+   "zh": "花香",
+   "families": [
+    "floral"
+   ],
+   "ground": "verdant",
+   "a": "sun",
+   "b": "guava",
+   "motif": "floral"
+  },
+  {
+   "key": "nutty",
+   "en": "Nutty",
+   "zh": "坚果",
+   "families": [
+    "nutty"
+   ],
+   "ground": "sun",
+   "a": "verdant",
+   "b": "plum",
+   "motif": "nutty"
+  },
+  {
+   "key": "tropical",
+   "en": "Tropical",
+   "zh": "热带水果",
+   "families": [
+    "tropical"
+   ],
+   "ground": "sky",
+   "a": "verdant",
+   "b": "sun",
+   "motif": "tropical"
+  },
+  {
+   "key": "honey",
+   "en": "Honey",
+   "zh": "蜂蜜",
+   "families": [
+    "honey"
+   ],
+   "ground": "guava",
+   "a": "verdant",
+   "b": "sun",
+   "motif": "honey"
+  },
+  {
+   "key": "tea",
+   "en": "Tea-like",
+   "zh": "茶感",
+   "families": [
+    "tea"
+   ],
+   "ground": "plum",
+   "a": "guava",
+   "b": "sun",
+   "motif": "tea"
+  },
+  {
+   "key": "dried_fruit",
+   "en": "Dried fruit",
+   "zh": "果干",
+   "families": [
+    "dried_fruit"
+   ],
+   "ground": "leaf",
+   "a": "oat",
+   "b": "verdant",
+   "motif": "dried_fruit"
+  },
+  {
+   "key": "spice",
+   "en": "Spice",
+   "zh": "香料",
+   "families": [
+    "spice"
+   ],
+   "ground": "verdant",
+   "a": "sun",
+   "b": "guava",
+   "motif": "spice"
+  },
+  {
+   "key": "fermented",
+   "en": "Winey & fermented",
+   "zh": "酒感发酵",
+   "families": [
+    "fermented"
+   ],
+   "ground": "sun",
+   "a": "verdant",
+   "b": "plum",
+   "motif": "fermented"
+  },
+  {
+   "key": "roasted",
+   "en": "Roasted",
+   "zh": "烘烤",
+   "families": [
+    "roasted"
+   ],
+   "ground": "sky",
+   "a": "verdant",
+   "b": "sun",
+   "motif": "roasted"
+  },
+  {
+   "key": "green",
+   "en": "Green & herbal",
+   "zh": "青草草本",
+   "families": [
+    "green"
+   ],
+   "ground": "guava",
+   "a": "verdant",
+   "b": "sun",
+   "motif": "green"
+  }
+ ]
+}
