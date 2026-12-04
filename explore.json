@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "2026-12-04.1",
+ "version": "2026-12-04.2",
  "_doc": "Explore 'By flavour' modules (D-022). Order = order on screen. Remove a module = delete it. families: catalogue families whose coffees it shows (union); ids: extra coffee ids. ground/a/b: theme swatch names or #RRGGBB. motif: built-in shape key; image: https PNG (transparent, square, >=312px) that replaces the motif. Hosted copy wins over the bundled one.",
  "modules": [
   {
