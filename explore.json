@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "2026-12-04.2",
+ "version": "2026-12-05.1",
  "_doc": "Explore 'By flavour' modules (D-022). Order = order on screen. Remove a module = delete it. families: catalogue families whose coffees it shows (union); ids: extra coffee ids. ground/a/b: theme swatch names or #RRGGBB. motif: built-in shape key; image: https PNG (transparent, square, >=312px) that replaces the motif. Hosted copy wins over the bundled one.",
  "modules": [
   {
@@ -70,9 +70,9 @@
    "families": [
     "cocoa"
    ],
-   "ground": "leaf",
-   "a": "oat",
-   "b": "verdant",
+   "ground": "cacao",
+   "a": "sun",
+   "b": "guava",
    "motif": "cocoa"
   },
   {
@@ -142,9 +142,9 @@
    "families": [
     "dried_fruit"
    ],
-   "ground": "leaf",
-   "a": "oat",
-   "b": "verdant",
+   "ground": "sky",
+   "a": "plum",
+   "b": "guava",
    "motif": "dried_fruit"
   },
   {
